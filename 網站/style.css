@@ -1,0 +1,22 @@
+#conditionArea{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:10px;
+}
+
+.conditionBtn{
+    padding:10px;
+    border:none;
+    border-radius:16px;
+    background:white;
+    cursor:pointer;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.conditionBtn img{
+    width:45px;
+    height:45px;
+}
